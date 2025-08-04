@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Facebook Auto-Poster for Automotive Business | Portfolio</title>
+  <style>
+    :root {
+      --bg-color: #0d0f14;
+      --card-color: #1a1c23;
+      --text-color: #ffffffcc;
+      --accent: #45aaf2;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--bg-color);
+      color: var(--text-color);
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background: var(--bg-color);
+    }
+
+    h1, h2 {
+      color: var(--accent);
+      margin-top: 0;
+    }
+
+    section {
+      background: var(--card-color);
+      border-radius: 1rem;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+
+    ul, ol {
+      padding-left: 1.5rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .footer {
+      text-align: center;
+      color: #aaa;
+      font-size: 0.95rem;
+      margin-top: 2rem;
+    }
+
+    .code-block pre {
+      background: #101318;
+      color: #ccc;
+      padding: 1rem;
+      border-radius: 0.75rem;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📣 Facebook Auto-Poster for Automotive Business</h1>
+    <p><strong>Tech Stack:</strong> Python · Facebook Graph API · GitHub Actions · JSON · REST API</p>
+
+    <section>
+      <h2>🛠 Overview</h2>
+      <p>
+        This project automates daily content distribution for a mobile car diagnostics business through Facebook Pages. The system publishes educational car care posts—paired with images and geotags—twice per day without manual intervention.
+      </p>
+      <p>
+        It was developed as part of the <strong>Rouqie Autos</strong> brand to simulate real-world client operations involving social media presence, diagnostics education, and audience retention.
+      </p>
+    </section>
+
+    <section>
+      <h2>🎯 Goals</h2>
+      <ul>
+        <li>Eliminate the need for manual Facebook posting.</li>
+        <li>Maintain a consistent brand presence with engaging content.</li>
+        <li>Include dynamic location tagging to simulate mobility in a local auto diagnostics business.</li>
+        <li>Offer a scalable framework for future brands or client campaigns.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>🔧 Features</h2>
+      <ul>
+        <li>
+          <strong>Graph API Integration:</strong>
+          Pulls and uses long-lived access tokens to authenticate and post directly to Facebook Pages via the Meta Graph API.
+        </li>
+        <li>
+          <strong>Dynamic Content Rotation:</strong>
+          Uses a pool of article-style educational posts written for car owners. Topics include:
+          <ul>
+            <li>"Signs Your ECU Needs Reprogramming"</li>
+            <li>"How Heat Damages Your Battery"</li>
+            <li>"The Truth About Fuel Additives"</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Randomized Media & Locations:</strong>
+          Each post selects a random image and place ID to simulate real-time mobility of the business across neighborhoods.
+        </li>
+        <li>
+          <strong>Twice-Daily Scheduling via GitHub Actions:</strong>
+          Uses scheduled GitHub Actions workflows to post in the morning (8 AM) and evening (8 PM), ensuring consistent audience engagement.
+        </li>
+        <li>
+          <strong>Retries & Error Handling:</strong>
+          Implements retry logic and status logging for failed photo uploads and post errors.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>🚀 Results</h2>
+      <ul>
+        <li>Saved 6–8 hours per week that would have been spent manually uploading posts.</li>
+        <li>Consistently increased Facebook Page activity, making the brand appear active and engaged.</li>
+        <li>Created a scalable, reusable framework that could be applied to other small businesses with minimal config.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>📁 Repository Structure (example)</h2>
+      <div class="code-block">
+<pre><code>├── main.py                  # Main posting logic
+├── campaigns.py             # Message bank, image links, place IDs
+├── .github
+│   └── workflows
+│       └── schedule.yml     # GitHub Actions scheduler
+├── utils/
+│   └── graph_api.py         # Token handling, media posting
+└── README.md
+</code></pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>✅ Tech Skills Applied</h2>
+      <ul>
+        <li>API Authentication (OAuth 2.0 for Facebook)</li>
+        <li>Python scripting with requests, datetime, and random</li>
+        <li>GitHub Actions CI/CD setup</li>
+        <li>JSON-driven content injection</li>
+        <li>Scheduling and automation principles</li>
+        <li>Debug logging and graceful failure handling</li>
+      </ul>
+    </section>
+
+    <div class="footer">
+      Project by Farouq Ishaq · Rouqie Autos · August 2025
+    </div>
+  </div>
+  <script src="scripts/script.js"></script>
+</body>
+</html>
+<script src="scripts/script.js"></script>
+</body>
+</html>
